@@ -1,9 +1,9 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 // import heroImg from './assets/hero.png'
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
-import './App.css'
-
+// import './App.css'
+// 
 // function App() {
 //   const [count, setCount] = useState(0)
 
@@ -120,61 +120,37 @@ import './App.css'
 // }
 
 // export default App
-import Home from "./Home"
+// 
+// import Counter from './Hooks/UseState/Counter.jsx'
+// import Score from './Hooks/UseState/Score.jsx'
+// import Score from './Hooks/UseState/Sc ore.jsx'
+// import Score from './Hooks/UseState/Score.jsx'
+// import Score from './Hooks/UseState/Score.jsx'
 
-function Player (Player) {
-  console.log (Player.name);
-    return (
-      <>
-        <div >
-          <hr></hr>
-          <hr></hr>
-          <h2>Player Id : {Player.obj1[0].id}</h2>
-          <h2>Player Name : {Player.obj1[0].name}</h2>
-          <h2>Player Team : {Player.obj1[0].team}</h2>
-          <hr></hr>
-          <hr></hr>
-          <h2>Player Id : {Player.obj1[1].id}</h2>
-          <h2>Player Name : {Player.obj1[1].name}</h2>
-          <h2>Player Team : {Player.obj1[1].team}</h2>
-          <hr></hr>
-          <hr></hr>
-        </div>
-      </>
-    )
-}
+import React from 'react'
+import Flipkart from './Components/Flipkart.jsx'
+// import { MoblieContext } from './Components/MobileContext.js'
+import User from './Hooks/Useeffect/User.jsx'
 
-function Data(prop) {
-  // console.log(prop);
-
-    return (
-      <>
-        <h2>Data Component</h2>
-        <h2>College Name :{prop.obj}</h2>
-      </>
-    )
-}
-
-function App () {
-  let Player_data = [{
-      id:100,
-      name:"Kohli",
-      team:"India"
-    },{
-      id:200,
-      name : "Sachin",
-      team : "SriLanka"
-    }]
-
+function App() {
+  // const mobile = "Iphone 19 pro"
   return (
     <>
-      <h1>"Welcome to App Browser"</h1>
-      <h2>js file</h2>
-      <Home/>
-      <Data obj = "SECE College"/>
-      <Player obj1 = {Player_data}/>
+      <center>
+        <h1>Welcome to App Component</h1>
+        <hr /><hr />
+        {/* <Flipkart mobile = {mobile}/>
+        <hr/>
+        {/* Prop Drilling 
+          useContext Hook*/}
+
+        {/* <MoblieContext.Provider value = {mobile}>
+          <Flipkart/>
+        </MoblieContext.Provider> */}
+        <User />
+
+      </center>
     </>
   )
 }
-
 export default App
