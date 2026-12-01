@@ -128,9 +128,17 @@
 // import Score from './Hooks/UseState/Score.jsx'
 
 import React from 'react'
-import Flipkart from './Components/Flipkart.jsx'
+// import Flipkart from './Components/Flipkart.jsx'
 // import { MoblieContext } from './Components/MobileContext.js'
-import User from './Hooks/Useeffect/User.jsx'
+// import User from './Hooks/Useeffect/User.jsx'
+// import Featch_Api from './Components/Featch_Api.jsx'
+import Registraction from './Components/Registration.jsx'
+import Home from './Pages/Home.jsx'
+import About from './Pages/About.jsx'
+import Contact from './Pages/Contact.jsx'
+import Navbar from './Components/Navbar.jsx'
+import {BrowserRouter, Routes, Route} from 'react-router-dom'
+
 
 function App() {
   // const mobile = "Iphone 19 pro"
@@ -147,8 +155,17 @@ function App() {
         {/* <MoblieContext.Provider value = {mobile}>
           <Flipkart/>
         </MoblieContext.Provider> */}
-        <User />
-
+        {/* <User /> */}
+        {/* <Featch_Api/> */}
+        {/* <Registraction /> */}
+        <BrowserRouter>
+        <Navbar/>
+          <Routes>
+            <Route path = '/home' element = {<Home/>}/>
+            <Route path = '/about' element = {<About/>}/>
+            <Route path = '/contact' element = {<Contact/>}/>
+          </Routes>
+        </BrowserRouter>
       </center>
     </>
   )

@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
